@@ -3,7 +3,7 @@
 **Evolve!** is a high-performance, cross-platform mobile application designed to help users build discipline, maintain consistency, and track daily personal growth. Built with Flutter, Firebase, and state-of-the-art state management architecture.
 # Web App Link
 Click to use my app on web! -> https://sweetsheep-bf4ac.firebaseapp.com/ (or) https://sweetsheep-bf4ac.web.app/ 
-
+📺 **Demo Video:** [Watch on YouTube](https://youtu.be/er7bdl672ak)
 ---
 ## Screenshots
 <img width="324" height="692" alt="image" src="https://github.com/user-attachments/assets/69618932-01b5-4a69-a328-cb3adbf6b1d2" />
